@@ -1,0 +1,34 @@
+#include "swoop.dtsi"
+
+/ {
+    kscan0: mock_kscan_0 {
+        compatible = "zmk,kscan-mock";
+        columns = <0>;
+        rows = <0>;
+        events = <0>;
+    };
+};
+
+// #include <dt-bindings/zmk/battery_reporting.h>
+
+// / {
+//     chosen {
+//         zmk,battery-reporting = &battery_reporting;
+//     };
+
+//     battery_reporting: battery_reporting {
+//         compatible = "zmk,battery-reporting";
+
+//         dongle {
+//             hidden;
+//         };
+//         left {
+//             // display-name = "Left";
+//             cpf = <ZMK_CPF_DESC_LEFT>;
+//         };
+//         right {
+//             // display-name = "Right";
+//             cpf = <ZMK_CPF_DESC_RIGHT>;
+//         };
+//     };
+// };

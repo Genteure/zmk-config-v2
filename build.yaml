@@ -1,0 +1,29 @@
+---
+include:
+
+  - board: nice_nano@2//zmk_debug
+    shield: swoop_left
+
+  - board: nice_nano@2//zmk_debug
+    shield: swoop_left
+    cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+    artifact-name: swoop_left_peripheral
+
+  - board: nice_nano@2//zmk_debug
+    shield: swoop_right
+
+  - board: nice_nano@2//zmk_debug
+    shield: swoop_right
+    snippet: zmk-usb-logging
+    artifact-name: swoop_right_usb_logging
+
+  - board: nice_nano@2//zmk_debug
+    shield: swoop_dongle
+
+  - board: nice_nano@2//zmk_debug
+    shield: swoop_dongle
+    snippet: zmk-usb-logging
+    artifact-name: swoop_dongle_usb_logging
+
+  - board: nice_nano@2//zmk_debug
+    shield: settings_reset
