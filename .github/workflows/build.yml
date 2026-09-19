@@ -4,4 +4,5 @@ on: [push, pull_request, workflow_dispatch]
 jobs:
   build:
     # uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@v0.3
-    uses: petejohanson/zmk/.github/workflows/build-user-config.yml@core-dump-experimentation
+    # uses: petejohanson/zmk/.github/workflows/build-user-config.yml@core-dump-experimentation
+    uses: genteure/zmk/.github/workflows/build-user-config.yml@ci/test-ubuntu-26.04

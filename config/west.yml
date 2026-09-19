@@ -6,10 +6,10 @@ manifest:
     # See https://docs.zephyrproject.org/3.2.0/develop/west/manifest.html#projects
   projects:
     - name: zmk
-      # remote: zmkfirmware
-      # revision: main
-      url: https://github.com/petejohanson/zmk
-      revision: core-dump-experimentation
+      remote: zmkfirmware
+      revision: main
+      # url: https://github.com/petejohanson/zmk
+      # revision: core-dump-experimentation
       import: app/west.yml
   self:
     path: config
